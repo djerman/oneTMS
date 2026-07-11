@@ -1,6 +1,8 @@
 # oneTMS — Transport Management System  
 Модул LOGISTIK платформе (oneWMS + oneTMS + Prati + Tenant + Gateway)
 
+> **Git:** `oneTMS/` је засебан nested Git репо у LOGISTIK workspace-у. Измене у овој фасцикли комитују се у oneTMS репоу, не у root `LOGISTIK` репоу.
+
 ## 📌 1. Увод
 Пројекат **oneTMS** је нови Transport Management System који представља трећи стуб LOGISTIK платформе, поред:
 
