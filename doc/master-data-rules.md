@@ -1,5 +1,9 @@
 # Master Data Архитектонска Правила за цео LOGISTIK систем (oneWMS + oneTMS + Prati)
 
+> **Статус:** `reference / superseded for platform ownership`
+> **Канонски parent:** [../../docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md](../../docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
+> **Правило приоритета:** овај документ више није platform ownership source-of-truth. За shared master data одлуке користити Data Ownership Master Plan.
+
 Овај документ дефинише унификована правила управљања *Master Data* ентитетима у оквиру LOGISTIK платформе, која се састоји од три независна, али интегрисива сервиса:
 
 - **oneWMS** (магацински систем)

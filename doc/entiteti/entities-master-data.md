@@ -1,5 +1,9 @@
 # Master Data Entities — `entities-master-data.md`
 
+> **Статус:** `reference / pre-alignment`
+> **Канонски parent:** [../../../docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md](../../../docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
+> **Напомена:** овај документ више није source-of-truth за shared master data ownership. Коначне одлуке су у platform Data Ownership Master Plan-у и будућем oneTMS domain alignment плану.
+
 Овај документ описује све master data ентитете који се користе у oneTMS систему.  
 Master data долази из централног **Master Data Hub-а** (Tenant сервис + Shadow Sync механизам), а користи се у свим компонентама TMS‑а: транспортним налозима, диспечингу, рутирању, праћењу и интеграцијама.
 

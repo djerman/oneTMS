@@ -1,5 +1,9 @@
 # oneTMS — API спецификација (MVP)
 
+> **Статус:** `reference / pre-alignment`
+> **Канонски parent:** [../docs/plan/03_ONETMS_MASTER_PLAN.md](../docs/plan/03_ONETMS_MASTER_PLAN.md)
+> **Напомена:** ова спецификација је draft/API input. Коначни API contract треба дефинисати у `oneTMS/docs/plan/03_02_TMS_API_CONTRACT_PLAN.md`.
+
 ## 1. Циљ фазе
 Ова фаза дефинише комплетан REST API за oneTMS систем, укључујући:
 - транспортне налоге,
@@ -289,4 +293,3 @@ components:
 ---
 
 Крај документа — Фаза 2 API спецификација (верзија 1.0)
-

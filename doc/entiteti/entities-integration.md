@@ -1,5 +1,9 @@
 # Integration Entities — `entities-integration.md`
 
+> **Статус:** `reference / pre-alignment`
+> **Канонски parent:** [../../docs/plan/03_ONETMS_MASTER_PLAN.md](../../docs/plan/03_ONETMS_MASTER_PLAN.md)
+> **Напомена:** помињање `Master Data Hub` и `shadow sync` у овом документу је стари design input. Коначни integration модел мора бити усклађен са platform ownership планом и будућим oneTMS integration contract-ом.
+
 Овај документ покрива ентитете који обезбеђују поуздану, auditabilnu и стабилну интеграцију TMS система са:
 
 - **oneWMS**  
@@ -115,4 +119,3 @@
 - једноставно отклањање грешака.
 
 Следећи документ → **`entities-system.md`**
-

@@ -18,6 +18,12 @@
 
 Овај документ дефинише архитектуру, фазе развоја и редослед изградње система.
 
+Канонски плански улаз за platform roadmap:
+
+- [oneTMS docs](./docs/README.md)
+- [oneTMS master plan](./docs/plan/03_ONETMS_MASTER_PLAN.md)
+- [Platform master plan](../docs/plan/00_PLATFORM_MASTER_PLAN.md)
+
 ---
 
 ## 📌 2. Технолошки оквир
