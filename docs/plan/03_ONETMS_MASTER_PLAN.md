@@ -93,3 +93,11 @@ oneTMS је планирани транспортни модул LOGISTIK пла
 1. Направити gap анализу постојећих `oneTMS/doc` докумената у односу на platform ownership модел.
 2. Закључати integration contract са oneWMS и oneGPS.
 3. Одлучити да ли се `oneTMS/doc` мигрира у `oneTMS/docs`.
+
+## 7. Услов за CI/CD укључење
+
+oneTMS не улази у platform test deployment док не постоје независан oneTMS
+репо, извршив backend/UI обим, одобрени WMS/GPS integration contract-и,
+објављени Docker image-ови и health/API/UI smoke сценарији. Тек тада
+platform/infra додаје oneTMS верзију у test version matrix. Production deploy
+није део овог предуслова.
