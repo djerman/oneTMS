@@ -21,6 +21,11 @@
 2. [Data Ownership Master Plan](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
 3. [oneTMS Master Plan](../docs/plan/03_ONETMS_MASTER_PLAN.md)
 
+Референце за master data, укључујући `master-data-rules.md` и
+`entiteti/entities-master-data.md`, садрже предлоге настале пре преноса
+власништва. За `Partner`, возни парк и остале заједничке податке примењује
+се [одељак о власништву из важећег плана](../docs/plan/03_ONETMS_MASTER_PLAN.md#4-ownership-смернице).
+
 ## Следећи корак
 
 Пре имплементације oneTMS-а треба направити:

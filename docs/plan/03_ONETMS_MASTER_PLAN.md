@@ -61,17 +61,28 @@ oneTMS је планирани транспортни модул LOGISTIK пла
 
 ## 4. Ownership смернице
 
-Почетна претпоставка:
+Платформски регистар власништва и циљна архитектура одређују уговоре
+за заједничке податке. У прихваћеном обухвату нове инсталације:
 
-- Partner/Customer, Address, External Location: `tenant-service`;
-- Vehicle, Driver, Carrier: `tenant-service`;
-- TransportOrder, Route, Stop, DispatchPlan: `oneTMS`;
-- TrackingEvent: owner `oneGPS`, oneTMS конзумира;
-- Shipment/Delivery order: owner `oneWMS`, oneTMS добија интеграциони contract.
+| Подаци | Власник и граница за oneTMS |
+|---|---|
+| `Partner`, `Contact`, `PartnerRoleType` | `master-data-service` (NVEL-64). Клијентска улога користи Partner референцу, а транспортни процес и његови подаци остају у oneTMS-у. |
+| `VehicleType`, `Vehicle`, `Driver` | `master-data-service` (NVEL-61). Расположивост за план и распоређивање возила и возача припадају oneTMS-у. |
+| `Calendar`, радни сати, изузеци и везе календара са возилом и возачем | `master-data-service` (NVEL-61). `LocationCalendar` и календарске референце пословне локације остају у `tenant-service`. |
+| Географски `Zone` и системски `ZoneType` | `master-data-service` (NVEL-61). GPS телеметрија и извршавање geofence правила припадају oneGPS-у. |
+| `Item`, `ItemGroup` и глобални каталог јединица мере | `master-data-service` (NVEL-61). Складишна проширења артикла припадају oneWMS-у. |
+| `BusinessLocation`, `Address` и `Location` у платформском моделу | `tenant-service`. Редослед стајалишта и рута припада oneTMS-у. |
+| `TransportOrder`, `Route`, `Stop`, `DispatchPlan` | `oneTMS`. |
+| WMS отпрема и испорука, GPS догађаји праћења | `oneWMS`, односно `oneGPS`. oneTMS користи одобрене интеграционе уговоре. |
+
+`Carrier` је изван одобреног MDS преноса возног парка. Власништво над
+`DeviceBinding` остаје отворено. Из фазе нове инсталације не следи
+миграција затечених података у сваком окружењу.
 
 Кровна правила:
 
-- [Data ownership master plan](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
+- [Платформски регистар власништва](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
+- [Циљна архитектура заједничких пословних података](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_08_SHARED_BUSINESS_MASTER_DATA_TARGET_ARCHITECTURE.md)
 
 ## 5. Постојеће oneTMS референце
 
