@@ -71,7 +71,7 @@ oneTMS је планирани транспортни модул LOGISTIK пла
 
 Кровна правила:
 
-- [Data ownership master plan](../../../docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
+- [Data ownership master plan](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
 
 ## 5. Постојеће oneTMS референце
 

@@ -23,6 +23,6 @@
 
 ## Platform референце
 
-- [Platform master plan](../../docs/plan/00_PLATFORM_MASTER_PLAN.md)
-- [Data ownership master plan](../../docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
-- [Shared entities and integrations](../../docs/architecture/shared-entities-and-integrations.md)
+- [Platform master plan](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_PLATFORM_MASTER_PLAN.md)
+- [Data ownership master plan](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
+- [Shared entities and integrations](https://github.com/djerman/logistic_central/blob/main/docs/architecture/shared-entities-and-integrations.md)

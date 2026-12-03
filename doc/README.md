@@ -2,7 +2,7 @@
 
 > **Статус:** `reference / pre-alignment`
 > **Канонски parent:** [../docs/plan/03_ONETMS_MASTER_PLAN.md](../docs/plan/03_ONETMS_MASTER_PLAN.md)
-> **Правило приоритета:** документи у овој фасцикли нису коначни source-of-truth док се не уради gap анализа у односу на platform ownership, auth и integration правила.
+> **Правило приоритета:** `oneTMS/docs/plan/03_ONETMS_MASTER_PLAN.md` је канонски module-level plan. Документи у овој фасцикли су reference/pre-alignment input и не смеју самостално да мењају platform ownership, architecture или active scope.
 
 ## Сврха
 
@@ -17,8 +17,8 @@
 
 Не смеју се користити као коначна спецификација ако су у конфликту са:
 
-1. [Platform Master Plan](../../docs/plan/00_PLATFORM_MASTER_PLAN.md)
-2. [Data Ownership Master Plan](../../docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
+1. [Platform Master Plan](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_PLATFORM_MASTER_PLAN.md)
+2. [Data Ownership Master Plan](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
 3. [oneTMS Master Plan](../docs/plan/03_ONETMS_MASTER_PLAN.md)
 
 ## Следећи корак
