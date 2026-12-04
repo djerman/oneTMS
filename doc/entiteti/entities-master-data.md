@@ -1,7 +1,7 @@
 # Master Data Entities — `entities-master-data.md`
 
 > **Статус:** `reference / pre-alignment`
-> **Канонски parent:** [../../../docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md](../../../docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
+> **Канонски parent:** [Data Ownership Master Plan](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_01_DATA_OWNERSHIP_MASTER_PLAN.md)
 > **Напомена:** овај документ више није source-of-truth за shared master data ownership. Коначне одлуке су у platform Data Ownership Master Plan-у и будућем oneTMS domain alignment плану.
 
 Овај документ описује све master data ентитете који се користе у oneTMS систему.  

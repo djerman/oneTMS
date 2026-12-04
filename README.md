@@ -24,7 +24,7 @@
 
 - [oneTMS docs](./docs/README.md)
 - [oneTMS master plan](./docs/plan/03_ONETMS_MASTER_PLAN.md)
-- [Platform master plan](../docs/plan/00_PLATFORM_MASTER_PLAN.md)
+- [Platform master plan](https://github.com/djerman/logistic_central/blob/main/docs/plan/00_PLATFORM_MASTER_PLAN.md)
 
 ---
 
